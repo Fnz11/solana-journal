@@ -10,7 +10,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/yasfik/crud-dapp-solana">
+  <a href="https://github.com/Fnz11/solana-journal">
     <img src="public/logo.svg" alt="Logo" width="80" height="80">
   </a>
 
@@ -19,14 +19,14 @@
   <p align="center" width="80">
    A decentralized journaling application built with Solana, Anchor, and Next.js. Create, update, and manage your personal journal entries permanently stored on the blockchain.
     <br />
-    <a href="https://github.com/yasfik/crud-dapp-solana"><strong>Explore the docs »</strong></a>
+    <a href="https://github.com/Fnz11/solana-journal"><strong>Explore the docs »</strong></a>
     <br />
     <br />
-    <a href="https://crud-dapp-solana.vercel.app">View Live Demo</a>
+    <a href="https://solana-journal.vercel.app">View Live Demo</a>
     ·
-    <a href="https://github.com/yasfik/crud-dapp-solana/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
+    <a href="https://github.com/Fnz11/solana-journal/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
     ·
-    <a href="https://github.com/yasfik/crud-dapp-solana/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a>
+    <a href="https://github.com/Fnz11/solana-journal/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a>
   </p>
 </div>
 
@@ -69,7 +69,7 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-[![Solana Journal DApp Screen Shot][product-screenshot]](https://crud-dapp-solana.vercel.app)
+[![Solana Journal DApp Screen Shot][product-screenshot]](https://solana-journal.vercel.app)
 
 Solana Journal DApp is a decentralized journaling application that leverages the Solana blockchain for permanent, tamper-proof storage of your personal thoughts and entries. Built with modern web technologies and Solana's high-performance blockchain, this application provides a secure, elegant, and user-friendly way to maintain your digital journal.
 
@@ -170,7 +170,7 @@ Ensure you have the following installed on your system:
 
 1. **Clone the repository**
    ```sh
-   git clone https://github.com/yasfik/crud-dapp-solana.git
+   git clone https://github.com/Fnz11/solana-journal.git
    cd crud-dapp-solana
    ```
 
@@ -318,20 +318,20 @@ finz1112@gmail.com
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- MARKDOWN LINKS & IMAGES -->
-[forks-shield]: https://img.shields.io/github/forks/yasfik/crud-dapp-solana.svg?style=for-the-badge
-[forks-url]: https://github.com/yasfik/crud-dapp-solana/network/members
-[stars-shield]: https://img.shields.io/github/stars/yasfik/crud-dapp-solana.svg?style=for-the-badge
-[stars-url]: https://github.com/yasfik/crud-dapp-solana/stargazers
-[issues-shield]: https://img.shields.io/github/issues/yasfik/crud-dapp-solana.svg?style=for-the-badge
-[issues-url]: https://github.com/yasfik/crud-dapp-solana/issues
-[license-shield]: https://img.shields.io/github/license/yasfik/crud-dapp-solana.svg?style=for-the-badge
-[license-url]: https://github.com/yasfik/crud-dapp-solana/blob/master/LICENSE
+[forks-shield]: https://img.shields.io/github/forks/Fnz11/solana-journal.svg?style=for-the-badge
+[forks-url]: https://github.com/Fnz11/solana-journal/network/members
+[stars-shield]: https://img.shields.io/github/stars/Fnz11/solana-journal.svg?style=for-the-badge
+[stars-url]: https://github.com/Fnz11/solana-journal/stargazers
+[issues-shield]: https://img.shields.io/github/issues/Fnz11/solana-journal.svg?style=for-the-badge
+[issues-url]: https://github.com/Fnz11/solana-journal/issues
+[license-shield]: https://img.shields.io/github/license/Fnz11/solana-journal.svg?style=for-the-badge
+[license-url]: https://github.com/Fnz11/solana-journal/blob/master/LICENSE
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/yourprofile
+[linkedin-url]: https://www.linkedin.com/in/fikri-nurdiansyah-214387286/
 [tele]: https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white
-[tele-url]: https://t.me/yourusername
+[tele-url]: https://t.me/yasfik
 [gmail]: https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white
-[gmail-url]: mailto:your.email@gmail.com
+[gmail-url]: mailto:finz1112@gmail.com
 [Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
 [Next-url]: https://nextjs.org/
 [React.js]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
